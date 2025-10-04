@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="card">
+        <div class="header">
+            <h2>Profile Card</h2>
+        </div>
+        <!-- Ảnh gốc -->
+        <img src="img/welcome.jpg" alt="Background" class="avatar-bg">
+        <!-- Ảnh nhỏ hình tròn sẽ hiện khi hover -->
+        <img src="img/image.png" alt="Avatar small" class="avatar small" id="avatarSmall" />
+        <div class="bottom">
+            <p class="about-me">Tôi là một Flazer⚡có sở thích với môn bóng rổ, xe hơi, yêu thích khám phá và tìm hiểu
+                các công nghệ mới. </p>
+            <div class="socials">
+                <a href="https://www.facebook.com/congtammya" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/_hctam313/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://zalo.me/0987658804" target="_blank"><img src="img/zalo.png" alt="Zalo"
+                        class="zalo-icon" /></a>
+                <a href="mailto:hctam3103@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+            <button class="button" id="aboutMeBtn">About Me</button>
+            <div class="overlay" id="overlay"></div>
+            <div id="popup" class="popup">
+                <div class="popup-content">
+                    <h2>Thông tin cá nhân</h2>
+                    <ul>
+                        <li><strong>Họ tên:</strong> Hoàng Công Tâm</li>
+                        <li><strong>Ngày sinh:</strong> 31/03/2005</li>
+                        <li><strong>Giới tính:</strong> Nam</li>
+                        <li><strong>Quê quán:</strong> Hà Nội</li>
+                        <li><strong>Số điện thoại:</strong> 0987658804</li>
+                        <li><strong>Sở thích:</strong> Nghe nhạc, Xem phim, Bóng rổ, Cầu lông,...</li>
+                        <li><strong>Bài hát yêu thích:</strong> Đừng làm trái tim anh đau <a
+                                href="https://www.youtube.com/watch?v=abPmZCZZrFA" target="_blank">Here</a></li>
+                        <button id="closePopupBtn" class="button">Đóng</button>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
